@@ -1,0 +1,32 @@
+{
+    box-sizing: border-box;
+}
+.tarjeta {
+    background-color: #D4EBF7;
+    border: 2px solid #B2FFD6;
+    width: 300px;
+
+padding-top: 20px;
+padding-right: 5px
+padding-bottom: 20px;
+padding-left: 15px;
+padding: 20 px 20 px;
+
+margin-top: 30px;
+margin-bottom: 30px;
+
+margin: 30px auto;
+margin: 50 px 90px 50px 90px;
+}
+body {
+     background-color: #EBF7F2;
+     font-family: 'Open Sans';
+}
+.contenedor {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+

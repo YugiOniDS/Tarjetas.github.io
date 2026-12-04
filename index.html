@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Mi pagina web con tarjetas</title>
+
+    <link rel="stylesheet" href="estiloscajas.css">
+
+    <style>
+        /* Estilos exclusivos para el carrusel con scroll */
+        .carrusel-canciones {
+            display: flex;
+            overflow-x: auto;
+            gap: 20px;
+            padding: 15px 5px;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .carrusel-canciones .tarjeta {
+            flex: 0 0 320px;
+            scroll-snap-align: start;
+        }
+    </style>
+</head>
+<body>
+    <!-- Carrusel con scroll horizontal para las canciones -->
+    <div class="carrusel-canciones">
+        <div class="tarjeta">
+          <h2>Top 1</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2SHTKB8YYlawTGIuJ2b2ok?utm_source=generator&si=29b9c4a518e44a26" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+         <h2>Top 2</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/37FUV1O6v2RSvw9wUrDaqh?utm_source=generator&si=940cda23d6c74d0c" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>La canción de mi brochachin</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6Ucocvd2YaEJRPmbT4SFgu?utm_source=generator&si=93e1b4d7b5274ace" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>la canción que le gusta a mi skibidi</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6ICDQClVaJ5OTs1P3GhJMl?utm_source=generator&si=9b213e921c404c01" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Top 3</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1AAjTcCp9v9g8bQM4fJDiF?utm_source=generator&si=de9c9cbbf2d04b70" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Top 4</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0Pie5DFAHHxpkONFUsAI6s?utm_source=generator&si=f34f522a14f44367" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>top 5</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3w5Ekq9O8g0gGFEsT77Ydi?utm_source=generator&si=d45eef6488cc461e" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Top 6</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4AkFvW4VdNDNmVXehylmrr?utm_source=generator&si=a58f89c2642049dc" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>top 7</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/5L9kgzrhy9IpgYEPD0624C?utm_source=generator&si=c26f528b96b14197" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>top 8</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0MuDd3B8PkEVIOOXYJcdpI?utm_source=generator&si=eb670853c334435f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Top 9</h2>
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1bwsm58CrY1xbTKqpau4NA?utm_source=generator&si=28c31617194741a0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <article class="tarjeta">
+            <span class="genero">Grunge</span>
+            <h3>1. Silver</h3>
+            <p class="artista">Nirvana</p>
+            <iframe width="320" height="315" src="https://www.youtube-nocookie.com/embed/QECJ9pCyhns?si=VIGfQZIB-LYAaeDx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </article>
+    </div>
+
+</body>
+</html>
